@@ -20,6 +20,7 @@ The subsystems within the Kanvas ecosystem will follow a Domain-Driven Design (D
 - Enums: This folder contains enumerated types used within the domain.
 - Exceptions: This folder contains exception types used within the domain.
 - Models: This folder contains classes that represent the data models for the domain.
+- Jobs: All async queuable jobs
 - Observers: This folder contains classes that observe and respond to changes in the models within the domain.
 - Repositories: This folder contains classes that handle data storage and retrieval for the domain.
 - Services or Support: This folder contains classes that provide additional functionality and support for the domain.
