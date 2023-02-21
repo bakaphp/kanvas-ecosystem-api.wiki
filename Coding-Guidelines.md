@@ -3,13 +3,13 @@ In this document, we will provide a comprehensive overview of the coding guideli
 **Folder Structure**
 
 - app: The app, located in the Kanvas ecosystem, serves as the primary interface for performing graph mutations and queries using our various domains such as CRM, Inventory, Ecosystem, etc. This is where all the core functionality of the system is exposed and can be accessed by end-users.
-- database: This folder contains all of the project's database migrations, following the framework documentation outlined in this link: **[https://laravel.com/docs/9.x/migrations](https://laravel.com/docs/9.x/migrations)**
+- database: This folder contains all of the project's database migrations, following the framework documentation outlined in this link: **[https://laravel.com/docs/9.x/migrations](https://laravel.com/docs/10.x/migrations)**
 - config: This folder contains the configuration files for both Laravel and any plugins used in the project.
 - graphql: This folder contains the GraphQL file definitions for the project. Each domain will have its own subfolder to avoid mixing things together.
 - src: This folder contains the source code for each subsystem within the project. we will go into more detail in this document.
 - test: This folder contains all the module and app test for the project, including unit and integration tests.
 
-**I like Spatie coding guideline with a few changes [https://spatie.be/guidelines/laravel-php](https://spatie.be/guidelines/laravel-php)  , we can follow it**
+**I like Spatie coding guideline with a few changes [https://spatie.be/guidelines/laravel-php](https://spatie.be/guidelines/laravel-php)  , we will follow it**
 
 ## Sub Module Structure (/src)
 
