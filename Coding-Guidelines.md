@@ -28,9 +28,9 @@ By adhering to this structure, we can ensure that the subsystems are organized, 
 
 **Actions vs Services**
 
-**Action classes will usually be concerned with doing one particular action (hence the name), whereas a service class may have multiple methods to perform multiple actions around a particular entity.**
+Action classes will usually be concerned with doing one particular action (hence the name), whereas a service class may have multiple methods to perform multiple actions around a particular entity.
 
-**When to use a Builder? @Frederick Peñaló @Arfenis Puello** 
+**When to use a Builder? 
 
 ****Naming Classes****
 
