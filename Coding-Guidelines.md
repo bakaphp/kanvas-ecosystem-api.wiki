@@ -1,5 +1,3 @@
-# Coding Guidelines for Kanvas Ecosystem v1
-
 In this document, we will provide a comprehensive overview of the coding guidelines for developing the Kanvas ecosystem v1 using Laravel. We will cover best practices, troubleshoot common issues, and provide clear and concise examples to help developers implement these guidelines effectively in their projects. Additionally, for developers new to the Kanvas ecosystem and Laravel, we will provide a section that covers getting started and the basics. This document will serve as a valuable resource for developers working with the Kanvas ecosystem and Laravel, ensuring that projects are developed in a consistent, maintainable, and efficient manner.
 
 ## Folder Structure
