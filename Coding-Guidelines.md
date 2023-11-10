@@ -56,7 +56,6 @@ We will be using the same name convention as Spatie with the following changes:
 
 When using Laravel within the domains of the Kanvas ecosystem, it is recommended to avoid global functions such as auth() directly within the domain logic. Instead, opt for a more explicit approach, utilizing dependency injection to pass required instances. For instance, rather than relying on auth()->user(), consider injecting the Users instance directly into the method. This enhances code readability, testability, and reduces implicit dependencies on Laravel's global functions, fostering a more modular and maintainable codebase.
 
-
 **Avoid:**
 ```php
 /**
@@ -67,13 +66,17 @@ When using Laravel within the domains of the Kanvas ecosystem, it is recommended
 public function scopeFromCompany(Builder $query, mixed $company = null): Builder
 {
     $company = $company instanceof Companies ? $company : auth()->user()->getCurrentCompany();
-
-    if (app()->bound(AppKey::class)) {
-        return $query->where('companies_id', '>', 0);
-    }
-
-    return $query->where('companies_id', $company->getId());
 }
 ```
 
+**Preferred:**
+
+```php
+public static function userAssociatedToCompany(Companies $company, Users $user): UsersAssociatedCompanies
+{
+  
+}
+```
+
+By adopting explicit dependency injection, you enhance code clarity, maintainability, and testability within your domains.
 
