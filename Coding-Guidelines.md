@@ -46,6 +46,8 @@ Action classes will usually be concerned with doing one particular action (hence
 
 ## When to use a Builder?
 
+In the context of the Kanvas, you should consider using a builder when you need to create your custom queries, especially when working with the Lighthouse GraphQL library. Builders in this context allow you to construct tailored queries that align with the specific requirements of your application. This flexibility is particularly useful when dealing with complex data retrieval scenarios or when you need to optimize queries for performance.
+
 ## Naming Classes
 
 We will be using the same name convention as Spatie with the following changes:
