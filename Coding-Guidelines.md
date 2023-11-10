@@ -36,6 +36,9 @@ The subsystems within the Kanvas ecosystem will follow a Domain-Driven Design (D
 
 - **Services or Support:** This folder contains classes that provide additional functionality and support for the domain.
 
+- **Events:** This folder the events classes for this specific domain.
+
+
 By adhering to this structure, we can ensure that the subsystems are organized, consistent, and easy to maintain.
 
 ## Actions vs Services
