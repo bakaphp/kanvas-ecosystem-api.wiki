@@ -51,3 +51,29 @@ In the context of the Kanvas, you should consider using a builder when you need 
 We will be using the same name convention as Spatie with the following changes:
 
 - We will always use Suffix, except for Model and DTO.
+
+## Dependency Injection and Domain Decoupling
+
+When using Laravel within the domains of the Kanvas ecosystem, it is recommended to avoid global functions such as auth() directly within the domain logic. Instead, opt for a more explicit approach, utilizing dependency injection to pass required instances. For instance, rather than relying on auth()->user(), consider injecting the Users instance directly into the method. This enhances code readability, testability, and reduces implicit dependencies on Laravel's global functions, fostering a more modular and maintainable codebase.
+
+
+**Avoid:**
+```php
+/**
+ * scopeCompany.
+ *
+ * @param mixed $company
+ */
+public function scopeFromCompany(Builder $query, mixed $company = null): Builder
+{
+    $company = $company instanceof Companies ? $company : auth()->user()->getCurrentCompany();
+
+    if (app()->bound(AppKey::class)) {
+        return $query->where('companies_id', '>', 0);
+    }
+
+    return $query->where('companies_id', $company->getId());
+}
+```
+
+
